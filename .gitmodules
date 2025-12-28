@@ -1,0 +1,6 @@
+[submodule "jobhunter"]
+	path = jobhunter
+	url = https://github.com/mngoc28/jobhunter.git
+[submodule "react-vite-jobhunter"]
+	path = react-vite-jobhunter
+	url = https://github.com/mngoc28/react-vite-jobhunter.git
